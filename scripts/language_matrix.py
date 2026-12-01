@@ -4,7 +4,7 @@ import os
 import urllib.request
 
 API = "https://api.github.com"
-OUT = "language_matrix.svg"
+OUT = "language-matrixs.yml"
 TOP_N = 6
 R, SW = 92, 20          # ring radius and stroke width (same geometry as the design)
 CX, CY = 160, 190
