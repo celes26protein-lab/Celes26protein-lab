@@ -1,10 +1,4 @@
-"""Build language_matrix.svg from the real language stats of a GitHub user.
 
-Uses only the Python standard library, so no install step is needed.
-Environment variables (set automatically by GitHub Actions):
-  GITHUB_REPOSITORY_OWNER  the user whose repos are counted
-  GITHUB_TOKEN             token used to call the GitHub API
-"""
 import json
 import os
 import urllib.request
