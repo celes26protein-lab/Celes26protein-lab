@@ -28,7 +28,7 @@
 ### Stats
 
 <a href="https://github.com/celes26protein-lab">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=celes26protein-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=030712&title_color=63E6FF&icon_color=7C83FF&text_color=FFFFFF" alt="GitHub statistics"/>
+<img width="55%" src="https://raw.githubusercontent.com/celes26protein-lab/celes26protein-lab/main/stats.svg" alt="GitHub stats"/>
 </a>
 
 <a href="https://github.com/celes26protein-lab">
