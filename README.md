@@ -30,6 +30,7 @@
 <a href="https://github.com/celes26protein-lab">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=celes26protein-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=030712&title_color=63E6FF&icon_color=7C83FF&text_color=FFFFFF" alt="GitHub statistics"/>
 </a>
+
 <a href="https://github.com/celes26protein-lab">
 <img height="170" src="https://streak-stats.demolab.com/?user=celes26protein-lab&theme=tokyonight&hide_border=true&background=030712&ring=63E6FF&fire=7C83FF&currStreakLabel=63E6FF" alt="GitHub contribution streak"/>
 </a>
