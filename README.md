@@ -12,8 +12,21 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=celes26protein-lab&label=Profile+views&color=orange&style=flat-square)
 
-- Fields: Bioinformatics, materials science, virology, quantum physics
-- Learning: AI for biology, simulation science, and algorithms for biology and virology
+### About Me
+
+Computational biochemistry: protein and viral systems studied with molecular
+dynamics, docking and QM/MM, plus small tools that support that work.
+
+**Research code**
+- [ACE2-AngII-project](https://github.com/celes26protein-lab/ACE2-AngII-project) — docking and MD of the ACE2–angiotensin complexes, supporting a 2026 paper in *Free Radical Biology and Medicine* ([DOI](https://doi.org/10.1016/j.freeradbiomed.2026.09.015))
+- [git_h2o2_project](https://github.com/celes26protein-lab/git_h2o2_project) — MD and DFT on the antioxidant mechanism of rosavin, supporting a 2026 paper in *Life* ([DOI](https://doi.org/10.3390/life16091510))
+- [qmmm-isotope-daily-learning](https://github.com/celes26protein-lab/qmmm-isotope-daily-learning) — an open log of QM/MM work on hydrogen isotope effects, including a run on an IBM quantum computer
+
+**Tools**
+- [MD Stats Auditor](https://md-stats-auditor-celes.streamlit.app/) — checks whether MD trajectory frames are being treated as independent samples when they are not
+- [GROMACS Command Generator](https://md-starter-app.celes26protein-lab.workers.dev/) — builds the command sequence for a standard MD run
+
+Learning: AI for biology, simulation science, quantum computing
 
 ### Programming
 
